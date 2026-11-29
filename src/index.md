@@ -19,12 +19,13 @@ Decarbonizing electricity is central to most national climate strategies, and pr
 The measure is easy to compare across countries and years, which makes it a natural headline number.
 It is also easy to over-read.
 Because it is a proportion, it says nothing on its own about how much fossil-fuel electricity a country still burns.
-A country that doubles its clean generation while its demand triples has a falling share of fossil power and a rising amount of it.
+For example, if a country's clean generation rises from 20 to 50 TWh while its total generation doubles from 100 to 200 TWh, its clean share rises from 20% to 25%, yet its fossil generation grows from 80 to 150 TWh.
 
 We examine this gap using country-level electricity data from Our World in Data (OWID) for 2000–2024.
 We compare the 108 countries with data at both endpoints and at least 10 TWh of generation in 2024, so that very small systems do not dominate the extremes.
 Clean electricity here means renewables plus nuclear.
 Of the 79 countries in this set that raised their clean share, 44 still generated more fossil-fuel electricity in 2024 than in 2000.
+Those 44 are 55.7% of the 79; across the 20 combinations of start year and size cutoff we checked ([Q5](./q5)), that figure ranges from 45.7% to 59.9%, and these are counts of countries, not shares of world electricity.
 That split motivates the rest of the project: a higher clean share and lower fossil generation are related, but they are not the same outcome.
 
 Our visualizations are built to let a reader move between the two views, share and absolute generation, and to see which countries, sources, and starting conditions account for the difference.
