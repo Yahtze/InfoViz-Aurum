@@ -21,7 +21,7 @@ The report submitted for each milestone is kept in `reports/`.
 
 ## Submission Commits
 
-The last commit before each deadline (11:59 PM Eastern).
+The last commit before each deadline (11:59 PM Eastern). Earlier commits may not contain that milestone's PDF, so find the PDFs for all milestones in `reports/` in the current state of the repository.
 
 | Milestone | Deadline | Commit |
 |---|---|---|
