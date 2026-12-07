@@ -29,7 +29,7 @@ The last commit before each deadline (11:59 PM Eastern). Earlier commits may not
 | M2: Sketches | Nov 2 | `793e9e3` |
 | M3: D3 Implementation | Nov 16 | `ddb3f82` |
 | M4 | Nov 30 | `563a50e` |
-| M5: Final Submission | Dec 7 | `b3e895c` |
+| M5: Final Submission | Dec 7 | `752ad16` (the poster alone was added afterward, in `0e464aa`) |
 
 ## Questions
 
