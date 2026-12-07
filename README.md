@@ -20,6 +20,8 @@ The report submitted for each milestone is kept in `reports/`.
 | M4 | [PDF](reports/milestone4Report.pdf) |
 | M5: Final Submission (Dec 7) | [PDF](reports/milestone5Report.pdf) |
 
+Final poster: [PDF](InfoVizPoster.pdf), [PNG](InfoVizPoster.png)
+
 ## Submission Commits
 
 The last commit before each deadline (11:59 PM Eastern). Earlier commits may not contain that milestone's PDF, so find the PDFs for all milestones in `reports/` in the current state of the repository.
@@ -30,7 +32,7 @@ The last commit before each deadline (11:59 PM Eastern). Earlier commits may not
 | M2: Sketches | Nov 2 | `793e9e3` |
 | M3: D3 Implementation | Nov 16 | `ddb3f82` |
 | M4 | Nov 30 | `563a50e` |
-| M5: Final Submission | Dec 7 | `6f5d7d3` (the commit following this one was the last commit) |
+| M5: Final Submission | Dec 7 | `a89d33c` (the commit following this one was the last commit) |
 
 ## Questions
 
