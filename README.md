@@ -2,6 +2,7 @@
 
 CS-GY 6313 Information Visualization (NYU, Fall 2026), group project.
 Team Aurum: Yathin Reddy Duvuru (yd3288), Yusuke Katsuki (yk3183).
+Data source: [Our World in Data](https://ourworldindata.org/energy), `owid_energy` dataset.
 
 Many countries raised the share of clean electricity between 2000 and 2024.
 We ask whether they also generated less electricity from fossil fuels.
@@ -13,8 +14,21 @@ The report submitted for each milestone is kept in `reports/`.
 
 | Milestone | Report |
 |---|---|
-| M2: Sketches (Nov 2) | [PDF](reports/milestone2Report.pdf) · [Markdown](reports/milestone2Report.md) |
+| M1: Proposal | [PDF](reports/milestone1Report.pdf) |
+| M2: Sketches (Nov 2) | [PDF](reports/milestone2Report.pdf) |
 | M3: D3 Implementation (Nov 16) | [PDF](reports/milestone3Report.pdf) |
+| M4 | [PDF](reports/milestone4Report.pdf) |
+
+## Submission Commits
+
+The commit on `main` that matches what we submitted for each milestone.
+
+| Milestone | Commit |
+|---|---|
+| M1: Proposal | None (the proposal was written before the repository's first commit, `91339b5`) |
+| M2: Sketches | `793e9e3` |
+| M3: D3 Implementation | `ddb3f82` |
+| M4 | `563a50e` |
 
 ## Questions
 
