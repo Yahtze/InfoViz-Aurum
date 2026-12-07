@@ -2,6 +2,7 @@
 
 CS-GY 6313 Information Visualization (NYU, Fall 2026), group project.
 Team Aurum: Yathin Reddy Duvuru (yd3288), Yusuke Katsuki (yk3183).
+Data source: [Our World in Data](https://ourworldindata.org/energy), `owid_energy` dataset.
 
 Many countries raised the share of clean electricity between 2000 and 2024.
 We ask whether they also generated less electricity from fossil fuels.
@@ -13,8 +14,22 @@ The report submitted for each milestone is kept in `reports/`.
 
 | Milestone | Report |
 |---|---|
-| M2: Sketches (Nov 2) | [PDF](reports/milestone2Report.pdf) · [Markdown](reports/milestone2Report.md) |
+| M1: Proposal | [PDF](reports/milestone1Report.pdf) |
+| M2: Sketches (Nov 2) | [PDF](reports/milestone2Report.pdf) |
 | M3: D3 Implementation (Nov 16) | [PDF](reports/milestone3Report.pdf) |
+| M4 | [PDF](reports/milestone4Report.pdf) |
+
+## Submission Commits
+
+The last commit before each deadline (11:59 PM Eastern). Earlier commits may not contain that milestone's PDF, so find the PDFs for all milestones in `reports/` in the current state of the repository.
+
+| Milestone | Deadline | Commit |
+|---|---|---|
+| M1: Proposal | Oct 19 | None (the repository's first commit, `91339b5`, is from Oct 25) |
+| M2: Sketches | Nov 2 | `793e9e3` |
+| M3: D3 Implementation | Nov 16 | `ddb3f82` |
+| M4 | Nov 30 | `563a50e` |
+| M5: Final Submission | Dec 7 | `752ad16` (the poster alone was added afterward, in `0e464aa`) |
 
 ## Questions
 
@@ -125,3 +140,4 @@ Course policy allows generative AI if we disclose which parts it produced. We ar
 | 2026-11-14 | Claude Code (Anthropic) | All the D3 code and text for the Q1, Q5, and Q6 pages, and addressed the M2 feedback, including the matched-pair chart | Yusuke checked all of them and created the PR |
 | 2026-10-31 | Codex (OpenAI) | The Python code that builds the data tables from the full OWID dataset, written entirely by AI from the domain questions agreed in M1. The Matplotlib syntax for the Q2–Q4 sketches, written from design choices Yathin made: the plot types, color scales and color schemes, legend use, and axis scales. AI only turned these choices into syntax | Yathin manually reviewed the code for correct use of the derived data tables and any transformations. Automated tests check data selection, source totals, and plot structure |
 | 2026-11-12 | Claude Code with Sonnet 5.5 (Anthropic) | The Observable Framework app (M3). Yathin passed a notebook from a course assignment as reference syntax for low-level d3.js, and AI used it to recreate the Matplotlib sketches in d3.js. The CSS styling of all interactive elements, including the full screen capability. The additional interactivity features added in response to feedback | Yathin manually verified that the code implements the designs correctly and follows the low-level d3.js syntax requirements |
+| 2026-12-06 | Claude Code with Sonnet 5.5 (Anthropic) | The poster figures. AI exported the charts from the running app as 300 DPI PNGs and enlarged the tick labels, legends, and titles so they are readable on the printed poster. The content of the visualizations was not modified | Yathin compared the exported images against the app and checked that the text sizes are readable at the printed size |
