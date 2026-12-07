@@ -21,14 +21,15 @@ The report submitted for each milestone is kept in `reports/`.
 
 ## Submission Commits
 
-The commit on `main` that matches what we submitted for each milestone.
+The last commit before each deadline (11:59 PM Eastern).
 
-| Milestone | Commit |
-|---|---|
-| M1: Proposal | None (the proposal was written before the repository's first commit, `91339b5`) |
-| M2: Sketches | `793e9e3` |
-| M3: D3 Implementation | `ddb3f82` |
-| M4 | `563a50e` |
+| Milestone | Deadline | Commit |
+|---|---|---|
+| M1: Proposal | Oct 19 | None (the repository's first commit, `91339b5`, is from Oct 25) |
+| M2: Sketches | Nov 2 | `793e9e3` |
+| M3: D3 Implementation | Nov 16 | `ddb3f82` |
+| M4 | Nov 30 | `563a50e` |
+| M5: Final Submission | Dec 7 | `b3e895c` |
 
 ## Questions
 
